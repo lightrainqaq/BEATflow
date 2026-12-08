@@ -12,7 +12,7 @@ Saved beats appear on the **Profile** page, where they can be played, reopened, 
 
 ## Try it
 
-- **Online:** https://YOUR-USERNAME.github.io/beatflow/
+- **Online:** https://lightrainqaq.github.io/BEATflow/
 - **Offline:** download `index.html` and open it in Chrome. Nothing needs to be installed.
 
 ## How it's built
